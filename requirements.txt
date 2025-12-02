@@ -1,0 +1,19 @@
+# For the UI and deployment
+streamlit
+# To handle API keys
+python-dotenv
+
+# For RAG core logic
+openai
+chromadb
+tiktoken
+langchain
+langchain-openai
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-chroma
+
+# For web scraping
+# crawl4ai
+# playwright
